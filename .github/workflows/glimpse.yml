@@ -3,7 +3,7 @@ name: Automatic image optimization by Glimpse
 on:
   push:
     # List every branch whose images should be optimized.
-    branches: [main, filming]
+    branches: [main, filming, demo]
   pull_request_review_comment:
     types: [created]
 
