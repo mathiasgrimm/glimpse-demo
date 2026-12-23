@@ -126,9 +126,9 @@
             "via": "optimize"
         },
         "wallpapers/neon-grid.jpg": {
-            "size": 238113,
-            "xxh128": "9d469a596ac193ae54652c859c4b7cc5",
-            "via": "optimize"
+            "size": 807956,
+            "xxh128": "ea8faed57c9c283b35356c96497cd2ca",
+            "via": "skip"
         },
         "wallpapers/pink-summit.jpg": {
             "size": 884135,
