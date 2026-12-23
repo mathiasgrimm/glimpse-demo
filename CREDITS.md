@@ -1,6 +1,6 @@
 # Photo credits
 
-All photos are from [Unsplash](https://unsplash.com) and are used under the [Unsplash License](https://unsplash.com/license).
+The photos in this list are from [Unsplash](https://unsplash.com) and are used under the [Unsplash License](https://unsplash.com/license).
 
 | File | Photographer |
 | --- | --- |

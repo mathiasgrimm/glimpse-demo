@@ -10,7 +10,7 @@ Look at the open pull request "Optimize images" to try it.
 
 ## The images
 
-- `wallpapers/`: photos from Unsplash, cropped to 3840 x 2160 and exported as JPEG at quality 98. Files that are already compressed more save less.
+- `wallpapers/`: mostly photos from Unsplash, cropped to 3840 x 2160 and exported as JPEG at quality 98. `neon-grid.jpg` is a drawing with thin colored lines, which JPEG does not keep well. It is a good image to reject. Files that are already compressed more save less.
 - `previews/`: drawn desktop previews as PNG. They are not screenshots of a real desktop.
 
 See [CREDITS.md](CREDITS.md) for the photographers. The photos are here only to demonstrate Glimpse. Please download them from Unsplash if you want to use them.
