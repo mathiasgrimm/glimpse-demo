@@ -101,9 +101,9 @@
             "via": "optimize"
         },
         "wallpapers/lorikeet.jpg": {
-            "size": 2089239,
-            "xxh128": "e62e75869532e2a57d883659e7a156f6",
-            "via": "optimize"
+            "size": 5803136,
+            "xxh128": "e0a3710d7a5465405757d122b5889dcd",
+            "via": "skip"
         },
         "wallpapers/macaw.jpg": {
             "size": 1729670,
